@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Telugu:wght@400;500;700&display=swap');
+
+.stApp {
+    background: #f8f9fc;
+}
+
+.stApp > header {
+    background: transparent;
+}
+
+h1, h2, h3 {
+    font-family: 'Inter', sans-serif;
+}
+
+div[data-testid="stSidebar"] {
+    background: #ffffff !important;
+    border-right: 1px solid #e8ecf1 !important;
+    box-shadow: 2px 0 12px rgba(0, 0, 0, 0.04);
+}
+
+div[data-testid="stSidebar"] .sidebar-content {
+    padding: 1.5rem 1rem;
+}
+
+div[data-testid="stSidebar"] * {
+    color: #1a1a2e !important;
+}
+
+div[data-testid="stSidebar"] label,
+div[data-testid="stSidebar"] .stSlider label,
+div[data-testid="stSidebar"] p,
+div[data-testid="stSidebar"] span,
+div[data-testid="stSidebar"] li {
+    color: #4a4a6a !important;
+}
+
+div[data-testid="stSidebar"] .st-bd {
+    color: #1a1a2e !important;
+}
+
+section[data-testid="stSidebar"] hr {
+    border-color: #e8ecf1 !important;
+}
+
+.stTextInput > div > div > input {
+    background: #ffffff !important;
+    border: 1px solid #d0d5dd !important;
+    border-radius: 10px !important;
+    color: #1a1a2e !important;
+    font-size: 1.1rem !important;
+    padding: 0.75rem 1rem !important;
+    font-family: 'Inter', sans-serif;
+}
+
+.stTextInput > div > div > input:focus {
+    border-color: #6c63ff !important;
+    box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.1) !important;
+}
+
+.stTextInput > div > div > input::placeholder {
+    color: #9aa0b0 !important;
+}
+
+.stTextArea > div > div > textarea {
+    background: #ffffff !important;
+    border: 1px solid #d0d5dd !important;
+    border-radius: 10px !important;
+    color: #1a1a2e !important;
+    font-size: 1.1rem !important;
+    font-family: 'Noto Sans Telugu', 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+.stTextArea > div > div > textarea:focus {
+    border-color: #6c63ff !important;
+    box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.1) !important;
+}
+
+.stTextArea > div > div > textarea::placeholder {
+    color: #9aa0b0 !important;
+}
+
+div.stButton > button:first-child {
+    background: #6c63ff !important;
+    border: none !important;
+    border-radius: 10px !important;
+    color: #ffffff !important;
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+    padding: 0.5rem 1.5rem !important;
+    transition: all 0.2s ease !important;
+    font-family: 'Inter', sans-serif;
+}
+
+div.stButton > button:first-child:hover {
+    background: #5b52e0 !important;
+    box-shadow: 0 4px 12px rgba(108, 99, 255, 0.25) !important;
+}
+
+div.stButton > button:first-child:active {
+    transform: translateY(0) !important;
+}
+
+div[data-testid="stMetricValue"] {
+    font-size: 2rem !important;
+    font-weight: 700 !important;
+    color: #6c63ff !important;
+}
+
+div[data-testid="stMetricLabel"] {
+    font-size: 0.85rem !important;
+    color: #6b7280 !important;
+    font-weight: 500 !important;
+}
+
+.stExpander {
+    background: #ffffff !important;
+    border-radius: 10px !important;
+    border: 1px solid #e8ecf1 !important;
+}
+
+.stExpander > div > div > div > div > div {
+    background: transparent !important;
+}
+
+div[data-testid="stMarkdownContainer"] {
+    color: #1a1a2e !important;
+}
+
+.stAlert {
+    background: #f0f4ff !important;
+    border: 1px solid #d6e0ff !important;
+    border-radius: 10px !important;
+    color: #1a1a2e !important;
+}
+
+div.stSelectbox > div > div > select {
+    background: #ffffff !important;
+    border: 1px solid #d0d5dd !important;
+    border-radius: 10px !important;
+    color: #1a1a2e !important;
+}
+
+.translation-card {
+    background: #ffffff;
+    border: 1px solid #e8ecf1;
+    border-radius: 14px;
+    padding: 1.75rem;
+    margin-top: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.translation-card .label {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.75rem;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    margin-bottom: 0.5rem;
+}
+
+.translation-card .telugu-text {
+    font-family: 'Noto Sans Telugu', 'Inter', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #1a1a2e;
+    line-height: 1.5;
+}
+
+.translation-card .english-text {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    color: #6b7280;
+    margin-top: 0.75rem;
+    font-style: italic;
+}
+
+.model-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #f0f0ff;
+    border: 1px solid #d6d6ff;
+    border-radius: 8px;
+    padding: 0.4rem 1rem;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.8rem;
+    color: #5b52e0;
+}
+
+.glow-dot {
+    width: 7px;
+    height: 7px;
+    background: #6c63ff;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.premium-divider {
+    height: 1px;
+    background: #e8ecf1;
+    margin: 1.5rem 0;
+}
+
+.stProgress > div > div > div > div {
+    background: #6c63ff !important;
+}
+
+footer {
+    display: none !important;
+}
+
+.stSpinner > div {
+    border-top-color: #6c63ff !important;
+}

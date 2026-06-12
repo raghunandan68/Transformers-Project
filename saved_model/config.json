@@ -1,0 +1,10 @@
+{
+  "vocab_size": 4000,
+  "sequence_length": 30,
+  "embed_dim": 96,
+  "dense_dim": 192,
+  "num_heads": 4,
+  "num_layers": 3,
+  "accuracy": 1.0,
+  "loss": 0.0016
+}
